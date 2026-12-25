@@ -1,4 +1,4 @@
-Lean proofs for 68, 67 and 66 points
+Lean proofs for 68, 67 and 66 points, and for the bound 44 in signed orders
 Copyright (c) 2026 Wilhelm Klopp
 
 Everything in this folder is under the Apache License 2.0 (file LICENSE), except for the following parts.
@@ -14,5 +14,8 @@ Everything in this folder is under the Apache License 2.0 (file LICENSE), except
    Most of Heptagon/Plane.lean is also in lean/Heptagon/Plane.lean of github.com/macklpgr/convex-heptagon-68, under the same MIT License. Covers.lean and
    Transversal.lean have the same names as files there, and Covers.lean shares a few definitions with the file there.
    The proofs follow the papers hexagonmath.org/2612.07752, 2612.07769 and 2612.07818 by the same authors.
+
+3. Heptagon/Signed44/ except Abstract.lean is the same code as published/, changed from points of the plane to signs on triples, under the same MIT License
+   (Heptagon/Signed44/NOTICE).
 
 Lean and Mathlib are not part of this folder; Lake downloads them (Apache License 2.0).

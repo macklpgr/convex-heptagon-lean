@@ -12,3 +12,4 @@ import Heptagon
 #print axioms Heptagon.Cover21.family_one_of_rows
 #print axioms Heptagon.Cover21.family_21
 #print axioms Heptagon.sixtySix
+#print axioms Heptagon.kept44_abstract

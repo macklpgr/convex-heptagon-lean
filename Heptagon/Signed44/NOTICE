@@ -1,0 +1,5 @@
+The files of this folder except Abstract.lean are the Lean code of Ali Uyar and Carlos Rey Gonzalez (MIT License, see published/LICENSE-Uyar and
+published/LICENSE-ReyGonzalez; origin of each file in published/NOTICE), with namespace ES7A in place of ES7 and with
+"finitely many places with signs that satisfy the four-point rule" in place of a set of points of the plane.
+Plane, Chains, Polygon and Reverse are rewritten for that; some lemmas about the size of the whole point set are left out in Reduction and Greedy.
+TRead.lean and Published.lean are new in this port, as in published/ (copyright 2026 Wilhelm Klopp, MIT License as well).
