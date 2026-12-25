@@ -1,0 +1,27 @@
+Origin of the files in this folder. All of it is under the MIT License: LICENSE-Uyar and LICENSE-ReyGonzalez.
+
+Ali Uyar, "Seventy-Two Points Force a Convex Heptagon" (doi:10.5281/zenodo.25128413,
+github.com/aliuyar1234/verified-math-bounds, folder 183-erdos-szekeres-es7), Lean folder, copied
+without change, Lean 4.35.0 -> 4.37.1:
+  ES7/{Plane,Chains,Polygon,Count,Greedy,Truncate,Bridge,Endpoints,Paths,PathRules,Obstructions,Separation,Cases,
+  Ranks,Fixed,FixedSelection,Ordered,Reduction,Reverse,Shapes,Catalogue,Activation,Board,BoardRules,Labels,
+  BoardLogic,Missing}.lean
+  ES7/LowCatalogue.lean: only the first part (the catalogue `lowColumn` and its two theorems); the part about
+  rejected points is left out, and the import is changed accordingly.
+
+C. Rey Gonzalez, "Sixty-Nine Points Force a Convex Heptagon", github.com/3A-MES/convex-heptagon-69,
+commit 9350b78, folder r24, copied without change:
+  Sym, GenM, GenA, GenD, GenF, GenR (.lean, formulas; GenM and GenA are translations of programs of Uyar)
+  ES7/{SymGood,PassD,SelM,SelPoints,SelRead,SelFirst,SelRealise,Equality,SelMake,ArmY,TerminalSame}.lean (leanK)
+  ES7/{SelF,SelFPoints,SelFRead,SelFFirst,SelFRealise,SelFMake,TerminalSame22,Split45,Regla,SelR,Kept44,Reflect45,
+  Main45,PassXY,Refs69}.lean (leanL)
+
+New in this port (copyright 2026 Wilhelm Klopp, MIT License as well, see the text of the other two licences):
+  GenT.lean: the formula of T24 in Lean, a translation of `generate('T', 24)` in r2_sources.py of Uyar.
+  ES7/TRead.lean: every terminal board satisfies that formula (instead of Uyar's Terminal/TerminalModel/T24, which
+  need his binary plans). The proofs use his Board rules and the layout of SelRead/SelFirst/SelRealise of Rey Gonzalez.
+  Published.lean: the facts from formulas; `terminal_any_of_23` and `Frame.Ctx.make` are copied from Final69.lean of
+  Rey Gonzalez without change.
+
+In this folder every file has a changed head: `module`, `public import` and `@[expose] public section` instead of `import`, and
+`#print axioms` lines are left out. Nothing else differs from the originals (exceptions as named above).

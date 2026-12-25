@@ -1,0 +1,18 @@
+Lean proofs for 68, 67 and 66 points
+Copyright (c) 2026 Wilhelm Klopp
+
+Everything in this folder is under the Apache License 2.0 (file LICENSE), except for the following parts.
+
+1. published/ is the Lean code of Ali Uyar and Carlos Rey Gonzalez, MIT License (published/LICENSE-Uyar and published/LICENSE-ReyGonzalez).
+   published/NOTICE lists every file with its origin and the changes. The files that are new there are under the MIT License as well.
+
+2. The formulas in Heptagon/Cover22, Heptagon/ThreeViews and Heptagon/Cover21 are translations of programs, and some comments quote the texts that belong to them:
+   generate.cpp from github.com/macklpgr/convex-heptagon-68; two.cpp and weak.cpp from github.com/macklpgr/convex-heptagon-67; cover22.cpp, split21.cpp, chord.cpp,
+   stage.cpp, ordered.py, special3.py, isolated.py, sand.cpp, ends21.cpp, lower.cpp and the texts in check/ from github.com/macklpgr/convex-heptagon-66.
+   Copyright (c) 2026 Mack Grenfell, Wilhelm Klopp, Dave Askey, Josh McStay, Johann Klopp, James Robert Brisbourne, Lorenz Köbis, Lukas Koebis, MIT License
+   (LICENSE-convex-heptagon).
+   Most of Heptagon/Plane.lean is also in lean/Heptagon/Plane.lean of github.com/macklpgr/convex-heptagon-68, under the same MIT License. Covers.lean and
+   Transversal.lean have the same names as files there, and Covers.lean shares a few definitions with the file there.
+   The proofs follow the papers hexagonmath.org/2612.07752, 2612.07769 and 2612.07818 by the same authors.
+
+Lean and Mathlib are not part of this folder; Lake downloads them (Apache License 2.0).

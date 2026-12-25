@@ -1,0 +1,32 @@
+name = "heptagon"
+defaultTargets = ["Heptagon"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+weak.linter.unusedSectionVars = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "Heptagon"
+
+# The Lean code of A. Uyar and C. Rey Gonzalez, see published/NOTICE
+[[lean_lib]]
+name = "ES7"
+srcDir = "published"
+leanOptions = { autoImplicit = true, relaxedAutoImplicit = true }
+
+[[lean_lib]]
+name = "Gen"
+srcDir = "published"
+roots = ["Sym", "GenM", "GenA", "GenD", "GenF", "GenR", "GenT"]
+leanOptions = { autoImplicit = true, relaxedAutoImplicit = true }
+
+[[lean_lib]]
+name = "Published"
+srcDir = "published"
+leanOptions = { autoImplicit = true, relaxedAutoImplicit = true }
